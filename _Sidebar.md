@@ -3,6 +3,6 @@
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
 
-[home]: #/wiki/Home
-[techdocs]: #/wiki/Technical-documentation
-[usermanual]: #/wiki/User-manual
+[home]: /Home
+[techdocs]: /Technical-documentation
+[usermanual]: /User-manual
