@@ -3,6 +3,6 @@
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[home]: #/wiki/Home
+[techdocs]: #/wiki/Technical-documentation
+[usermanual]: #/wiki/User-manual
