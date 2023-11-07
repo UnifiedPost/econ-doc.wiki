@@ -5,4 +5,4 @@
 
 [home]: /Home
 [techdocs]: /Technical-documentation
-[Releasenotes]: /One-more-page-3
+[Releasenotes]: /wiki/One-more-page-3
