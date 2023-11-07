@@ -1,8 +1,8 @@
-# My menu (Sidebar1)
+# Euroconnector
 * [Home][home]
-* [Technical documentation][techdocs]
-* [Release notesl][Releasenotes]
+* [OpenAPI definition][econdef]
+* [OpenAPI release notes][econrel]
 
 [home]: /Home
-[techdocs]: /Technical-documentation
-[Releasenotes]: /UnifiedPost/econ-doc/wiki/One-more-page-3
+[econdef]: /UnifiedPost/econ-doc/wiki/econ-def
+[econrel]: /UnifiedPost/econ-doc/wiki/econ-def
