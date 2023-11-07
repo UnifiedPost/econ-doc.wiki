@@ -8,7 +8,7 @@
 ## Release notes
 
 ### Release: 2023-10-06 | v1.0.1
- - PUT /Entities/{id} :tada:
+ - PUT /Entities/{id} 🆕
  - dddd
 
 ### Release: 2023-10-13 | v1.0.0
