@@ -8,7 +8,9 @@
 ## Release notes
 
 ### Release: 2023-10-06 | v1.0.1
- - PUT /Entities/{id} 🆕
+ - /Entities/{id} 🆕
+   - `POST` method changed into `PUT`
+   - request structure adjustments
  - /Authorization/token-create
    - responses added: 400, 401
 
