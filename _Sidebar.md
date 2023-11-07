@@ -5,4 +5,4 @@
 
 [home]: /Home
 [techdocs]: /Technical-documentation
-[usermanual]: /User-manual
+[Release notes]: /One-more-page-3
