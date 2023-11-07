@@ -8,9 +8,6 @@
 ## Release notes
 
 ### Release: 2023-10-06 | v1.0.1
- - end-point `PUT /Entities/{id}/edit` ⚠️
-   - `POST` method changed into `PUT`
-   - request structure adjustments
  - end-point `POST /Authorization/token-create`
    - responses adjusted: 400, 401
  - end-point `GET /Authorization/token-refresh`
@@ -18,6 +15,20 @@
  - Enumerator `DocumentStatusEnum` enriched with the value `delivered`
  - end-point `/Documents/received-list` ⚠️
    - `POST` method changed into `GET`
+ - end-point `/Documents/search`
+   - request structure adjustments
+ - end-point `/Entities/peppol-lookup/{id}`
+   - responses adjusted: 200, 400
+ - end-point `PUT /Entities/{id}/edit` ⚠️
+   - `POST` method changed into `PUT`
+   - request structure adjustments
+ - end-point `POST /Entities/search`
+   - request structure adjustments
+ - end-point `GET /Entities/{id}`
+   - response adjusted: 200
+ - end-point `PUT /Entities/{id}/secret-key`
+   - response adjusted: 200
+
 
 
 ### Release: 2023-10-13 | v1.0.0
