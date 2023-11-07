@@ -3,4 +3,4 @@
 * [OpenAPI release notes][econrel]
 
 [econdef]: /UnifiedPost/econ-doc/wiki/OpenAPI-definition
-[econrel]: /UnifiedPost/econ-doc/wiki/econ-def
+[econrel]: /UnifiedPost/econ-doc/wiki/OpenAPI-release-notes
