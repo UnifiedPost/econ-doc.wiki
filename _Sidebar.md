@@ -1,8 +1,8 @@
 # My menu (Sidebar1)
 * [Home][home]
 * [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [Release notesl][Releasenotes]
 
 [home]: /Home
 [techdocs]: /Technical-documentation
-[Release notes]: /One-more-page-3
+[Releasenotes]: /One-more-page-3
