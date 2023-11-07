@@ -1,6 +1,6 @@
 ## Release notes
 
-### Release: 2023-10-06 | v1.0.1
+### Release: 2023-11-06 | v1.0.1
  - end-point **POST /Authorization/token-create**
    - responses adjusted: 400, 401
  - end-point **GET /Authorization/token-refresh**
