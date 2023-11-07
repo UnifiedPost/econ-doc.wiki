@@ -12,12 +12,13 @@
    - responses adjusted: 400, 401
  - end-point `GET /Authorization/token-refresh`
    - responses adjusted: 400, 401, 403
- - Enumerator `DocumentStatusEnum` enriched with the value `delivered`
- - end-point `/Documents/received-list` ⚠️
+ - Document status enumerator `DocumentStatusEnum` enriched
+   - enum: [new, sent, **delivered**, received, error, held, deleted]
+ - end-point `GET /Documents/received-list` ⚠️
    - `POST` method changed into `GET`
- - end-point `/Documents/search`
+ - end-point `POST /Documents/search`
    - request structure adjustments
- - end-point `/Entities/peppol-lookup/{id}`
+ - end-point `GET /Entities/peppol-lookup/{id}`
    - responses adjusted: 200, 400
  - end-point `PUT /Entities/{id}/edit` ⚠️
    - `POST` method changed into `PUT`
