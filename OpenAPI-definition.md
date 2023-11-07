@@ -9,7 +9,8 @@
 
 ### Release: 2023-10-06 | v1.0.1
  - PUT /Entities/{id} 🆕
- - dddd
+ - /Authorization/token-create
+   - responses added: 400, 401
 
 ### Release: 2023-10-13 | v1.0.0
  - initial version
