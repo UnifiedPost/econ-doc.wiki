@@ -5,4 +5,4 @@
 
 [home]: /Home
 [techdocs]: /Technical-documentation
-[Releasenotes]: /wiki/One-more-page-3
+[Releasenotes]: /UnifiedPost/econ-doc/wiki/One-more-page-3
