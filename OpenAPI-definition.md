@@ -7,10 +7,10 @@
 
 ## Release notes
 
-### Release v1.0.1
+### Release: 2023-10-06 | v1.0.1
  - dddd
  - dddd
 
-### Release: v1.0.0
+### Release: 2023-10-13 | v1.0.0
  - dddd
  - dddd
