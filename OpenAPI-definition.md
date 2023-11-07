@@ -8,10 +8,10 @@
 ## Release notes
 
 ### Release: 2023-10-06 | v1.0.1
- - /Entities/{id} 🆕
+ - end-point `/Entities/{id}/edit` 🆕
    - `POST` method changed into `PUT`
    - request structure adjustments
- - /Authorization/token-create
+ - end-point `/Authorization/token-create`
    - responses added: 400, 401
 
 ### Release: 2023-10-13 | v1.0.0
