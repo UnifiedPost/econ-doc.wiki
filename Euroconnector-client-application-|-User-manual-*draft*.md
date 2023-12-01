@@ -1,15 +1,21 @@
-# Euroconnector client application | User manual *draft*
+# User manual #draft#
 xxxx
+
+## Technical requirements
+The minimum requirements for running the software required to operate the Euroconnector are listed below:
+- Microsoft Windows 10 or later
+- Internet Connectivity
+
 
 ## Getting started 
 xxxxxx
 
 ### Installing instructions
-The application has fully prepared and ready to use version for Windows platform.
+The application has fully prepared and ready to use version for Microsoft Windows 10 (or later) platform.
 
 In order to start using it you need to:
 - download the latest release of the application from [Releases page](https://github.com/UnifiedPost/econ-client-app/releases);
-- extract the downloaded package `euroconnector-clientapp-*-win10-x64.zip` into a local folder, e.g. `C:\APPS\euroconnector-clientapp`;
+- extract the downloaded package `euroconnector-clientapp-*-win10-x64.zip` into a local folder, for instance `C:\APPS\euroconnector-clientapp`;
 - then click on the executable file `EuroConnector.ClientApp.exe` and the application is ready to use.
 
 ### Navigating the application
@@ -27,15 +33,17 @@ Once you have the credentials, please enter them into the application **Setup** 
  - Secret key
  - API URL
 
-and click [SAVE] button.
+and click **[SAVE]** button.
 
 The connection should be established and you will be moved to the **Home** screen of the application.
 
 #### Menu item | Home
 Presents the dashboard of the application. It contains several parts:
-- the version and some additional information from the Access point API. Information is presented if the connection to the API was successful;
+- current date and time
+- the version and some additional information from the Access point API. Information is presented if the connection to the API was established successfully;
 - the version of the current application.
 
+![Euroconnector application view](https://adas.org.au/wp-content/uploads/2017/12/IPU-CET-Application-Form-150x150.jpg)
 
 #### Menu item | Inbox
 xxxx
