@@ -1,4 +1,4 @@
-# User manual
+# Euroconnector client application | User manual *draft*
 xxxx
 
 ## Getting started 
@@ -15,7 +15,7 @@ In order to start using it you need to:
 ### Navigating the application
 After you start the `EuroConnector.ClientApp.exe` the following screen should be loaded:
 
-[image]
+![Euroconnector application view](https://adas.org.au/wp-content/uploads/2017/12/IPU-CET-Application-Form-150x150.jpg)
 
 
 
