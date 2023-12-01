@@ -20,12 +20,20 @@ After you start the `EuroConnector.ClientApp.exe` the following application view
 The next sections explains the functions which are available in the application.
 
 #### Menu item: Setup
-First what you need to do is to prepare the application for the work. You should have the connection credentials to the API which should be provided by your ERP or your Access point provider. If you don't have it, please contact your provider.
+First what you need to do is to prepare the application for the work. You should have the connection credentials to the API which are created by your ERP or your Access point provider. If you don't have it, please contact your provider.
 
+Once you have the credentials, please enter them into the application **Setup** fields:
+ - User name
+ - Secret key
+ - API URL
+
+and click [SAVE] button.
+
+The connection should be established and you will be moved to the **Home** screen of the application.
 
 #### Menu item | Home
 Presents the dashboard of the application. It contains several parts:
-- the version and some additional information from the Access point API. Information is presented if the connection to the API was succesfull;
+- the version and some additional information from the Access point API. Information is presented if the connection to the API was successful;
 - the version of the current application.
 
 
