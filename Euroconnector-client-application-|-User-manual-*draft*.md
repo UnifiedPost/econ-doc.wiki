@@ -1,6 +1,3 @@
-# Euroconnector client application
-User manual
-
 ## Getting started 
 xxxxxx
 
