@@ -13,23 +13,28 @@ In order to start using it you need to:
 - then click on the executable file `EuroConnector.ClientApp.exe` and the application is ready to use.
 
 ### Navigating the application
-After you start the `EuroConnector.ClientApp.exe` the following screen should be loaded:
+After you start the `EuroConnector.ClientApp.exe` the following application view should be loaded:
 
 ![Euroconnector application view](https://adas.org.au/wp-content/uploads/2017/12/IPU-CET-Application-Form-150x150.jpg)
 
+The next sections explains the functions which are available in the application.
+
+#### Menu item: Setup
+First what you need to do is to prepare the application for the work. You should have the connection credentials to the API which should be provided by your ERP or your Access point provider. If you don't have it, please contact your provider.
 
 
-#### Menu item: Home
-xxxx
+#### Menu item | Home
+Presents the dashboard of the application. It contains several parts:
+- the version and some additional information from the Access point API. Information is presented if the connection to the API was succesfull;
+- the version of the current application.
 
-#### Menu item: Inbox
+
+#### Menu item | Inbox
 xxxx
 
 #### Menu item: Outbox
 xxxx
 
-#### Menu item: Setup
-xxxx
 
 #### Menu item: Logs
 xxxx
