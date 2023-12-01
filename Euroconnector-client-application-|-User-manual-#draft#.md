@@ -38,7 +38,7 @@ The connection should be established and you will be moved to the **Home** scree
 
 #### Menu item | Home
 Presents the dashboard of the application. It contains several parts:
-- current date and time
+- current date and time;
 - the version and some additional information from the Access point API. Information is presented if the connection to the API was established successfully;
 - the version of the current application.
 
