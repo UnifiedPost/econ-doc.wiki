@@ -19,7 +19,7 @@ After you start the `EuroConnector.ClientApp.exe` the following application view
 
 The next sections explains the functions which are available in the application.
 
-#### Menu item: Setup
+#### Menu item | Setup
 First what you need to do is to prepare the application for the work. You should have the connection credentials to the API which are created by your ERP or your Access point provider. If you don't have it, please contact your provider.
 
 Once you have the credentials, please enter them into the application **Setup** fields:
@@ -40,11 +40,11 @@ Presents the dashboard of the application. It contains several parts:
 #### Menu item | Inbox
 xxxx
 
-#### Menu item: Outbox
+#### Menu item | Outbox
 xxxx
 
 
-#### Menu item: Logs
+#### Menu item | Logs
 xxxx
 
 
