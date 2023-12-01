@@ -2,28 +2,36 @@
 User manual
 
 ## Getting started 
-xxxx
+xxxxxx
 
 ### Installing the application
-- Download latest release of the application from [Releases page](https://github.com/UnifiedPost/econ-client-app/releases)
-- Extract the downloaded package `euroconnector-clientapp-*.zip` into a local folder, e.g. `C:\APPS\euroconnector-clientapp`
+The application has fully prepared and ready to use version for Windows platform.
+
+In order to start using it you need to:
+- Download the latest release of the application from [Releases page](https://github.com/UnifiedPost/econ-client-app/releases);
+- Extract the downloaded package `euroconnector-clientapp-*-win10-x64.zip` into a local folder, e.g. `C:\APPS\euroconnector-clientapp`;
+- Click on the executable file `EuroConnector.ClientApp.exe` and the application is ready to use.
 
 ### Navigating the application
-Euroconnector application bla bla bla
+After you start the `EuroConnector.ClientApp.exe` the following screen should be loaded:
 
-### Menu item: Home
+[image]
+
+
+
+#### Menu item: Home
 xxxx
 
-### Menu item: Inbox
+#### Menu item: Inbox
 xxxx
 
-### Menu item: Outbox
+#### Menu item: Outbox
 xxxx
 
-### Menu item: Setup
+#### Menu item: Setup
 xxxx
 
-### Menu item: Logs
+#### Menu item: Logs
 xxxx
 
 
