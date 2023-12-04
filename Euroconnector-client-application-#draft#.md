@@ -1,4 +1,4 @@
-# Euroconnector client application | User manual #draft#
+# User manual
 
 ## Technical requirements
 The minimum requirements for running the software required to operate the Euroconnector are listed below:
