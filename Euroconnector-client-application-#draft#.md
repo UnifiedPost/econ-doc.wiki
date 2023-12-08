@@ -37,6 +37,8 @@ and click **[SAVE]** button.
 
 The connection should be established and you will be moved to the [**Home**](#menu-item--home) screen of the application.
 
+Also you will be asked to enter the settings for Inbox and Outbox folders. Please enter them and click **[SAVE]** also.
+
 
 #### Menu item | Home
 Presents the dashboard of the application. It contains several parts:
