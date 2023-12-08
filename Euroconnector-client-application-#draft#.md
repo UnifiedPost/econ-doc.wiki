@@ -21,7 +21,7 @@ In order to start using it you need to:
 ### Navigating the application
 After you start the `EuroConnector.ClientApp.exe` the following application view should be loaded:
 
-![Euroconnector application view](https://adas.org.au/wp-content/uploads/2017/12/IPU-CET-Application-Form-150x150.jpg)
+![Euroconnector econ-first-run-setup](https://einvoice.epay.lt/documentation/.econ-images/econ-first-run-setup.PNG)
 
 The next sections explains the functions which are available in the application.
 
