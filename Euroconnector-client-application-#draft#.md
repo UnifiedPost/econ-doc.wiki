@@ -7,7 +7,8 @@ The minimum requirements for running the software required to operate the Euroco
 
 
 ## Getting started 
-xxxxxx
+The Euroconnector client-app is the application used to send and receive invoices via Peppol network. Application is able to handle invoices using [Euroconnector OpenAPI standard definition](https://app.swaggerhub.com/apis-docs/euroconnector/econ-def). The invoices should follow the [Peppol BIS3 standard](https://docs.peppol.eu/poacc/billing/3.0/).
+
 
 ### Installing instructions
 The application has fully prepared and ready to use version for Microsoft Windows 10 (or later) platform.
