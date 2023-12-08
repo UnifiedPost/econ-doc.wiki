@@ -77,4 +77,4 @@ Use the Logs view for troubleshooting the events:
 
 <img src="https://einvoice.epay.lt/documentation/.econ-images/econ-logs.PNG" width=75%>
 
-You can filter logs by date and log level, do some extra filter by adding search keywords.
+You can filter logs by date and log level, do some extra filtering by adding search keywords.
