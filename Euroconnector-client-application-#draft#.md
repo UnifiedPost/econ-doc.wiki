@@ -26,7 +26,7 @@ After you start the `EuroConnector.ClientApp.exe` the following application view
 The next sections explains the functions which are available in the application.
 
 #### Menu item | Setup
-First what you need to do is to prepare the connection to the Euroconnector OpenAPI. The API is handled by the Access point provider. The connection credentials are created by the ERP/EDI provider or the Access point provider. If you don't have the credentials, please contact the provider(s).
+In the first run you will be asked to enter the connection credential for the Euroconnector OpenAPI. The API is handled by the Access point provider. The connection credentials are created by the ERP/EDI provider or the Access point provider. If you don't have the credentials, please contact the provider(s).
 
 Once you have the credentials, please enter them into the application **Setup** fields:
  - User name
@@ -43,10 +43,13 @@ Presents the dashboard of the application. It contains several parts:
 - the version and some additional information from the Access point API. Information is presented if the connection to the API was established successfully;
 - the version of the current application.
 
-![Euroconnector application view](https://einvoice.epay.lt/documentation/.econ-images/econ-home.PNG)
+![Euroconnector Home](https://einvoice.epay.lt/documentation/.econ-images/econ-home.PNG)
 
 #### Menu item | Inbox
-xxxx
+The view like below is displayed should be loaded when you select the Inbox item:
+
+![Euroconnector Inbox](https://einvoice.epay.lt/documentation/.econ-images/econ-inbox.PNG)
+
 
 #### Menu item | Outbox
 xxxx
