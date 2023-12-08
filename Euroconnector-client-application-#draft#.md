@@ -57,7 +57,7 @@ There are few operations available here:
  - View Document Data - retrieves more metadata about newly received document. It depends on Access point provider's implementation how many data is displayed.
  - Download Document - downloads the document content from the API and saves it to the local Inbox folder as BIS3 UBL file. Open that folder in order to read those files.
 
-If you want to download all received documents at once, please click the button **[DOWNLOAD ALL DOCUMENTS]**.
+If you want to download all received documents at once, please click the button **[DOWNLOAD&nbsp;ALL&nbsp;DOCUMENTS]**.
 
 If there is no new documents in Inbox, the document table is not displayed.
 
