@@ -62,22 +62,19 @@ If you want to download all received documents at once, please click the button 
 The documents table is not displayed if there is no new documents in the Inbox.
 
 #### Menu item | Outbox
-Select on Outbox menu item in order to see your outgoing documents:
+Select the Outbox menu item in order to handle your outgoing documents:
 
 <img src="https://einvoice.epay.lt/documentation/.econ-images/econ-outbox1.PNG" width=75%>
 
+The view contains 3 sections:
+ - **Outbox Spool** - where to place BIS3 UBL files (documents) in order to get them send out;
+ - **Sent** - where the sent documents will be moved after they are successfully sent out;
+ - **Failed** - where the documents are placed if they have been failed during the sending process. The error description could be found next to the original file with the `*.json` extention.
 
 
 #### Menu item | Logs
-xxxx
+Use the Logs view for troubleshooting the events:
 
+<img src="https://einvoice.epay.lt/documentation/.econ-images/econ-logs.PNG" width=75%>
 
-## Step-by-step instructions
-XXXX
-
-## Troubleshooting 
-XXXX
-
-
-
-
+You can filter logs by date and log level, do some extra filter by adding search keywords.
