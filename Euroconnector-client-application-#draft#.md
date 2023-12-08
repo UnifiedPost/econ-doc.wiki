@@ -1,13 +1,13 @@
 # User manual
 
 ## Technical requirements
-The minimum requirements for running the software required to operate the Euroconnector are listed below:
+The minimum requirements for running the software required to operate the Euroconnector client-app are listed below:
 - Microsoft Windows 10 or later
 - Internet Connectivity
 
 
 ## Getting started 
-The Euroconnector client-app is the application used to send and receive invoices via Peppol network. Application is able to handle invoices using [Euroconnector OpenAPI standard definition](https://app.swaggerhub.com/apis-docs/euroconnector/econ-def). The invoices should follow the [Peppol BIS3 standard](https://docs.peppol.eu/poacc/billing/3.0/).
+The Euroconnector client-app is the application used to send and receive invoices via Peppol network. Application is able to handle invoices using [Euroconnector OpenAPI standard definition](https://app.swaggerhub.com/apis-docs/euroconnector/econ-def). The invoices should follow the [Peppol BIS Billing 3.0 standard](https://docs.peppol.eu/poacc/billing/3.0/).
 
 
 ### Installing instructions
@@ -16,7 +16,7 @@ The application has fully prepared and ready to use version for Microsoft Window
 In order to start using it you need to:
 - download the latest release of the application from [Releases page](https://github.com/UnifiedPost/econ-client-app/releases);
 - extract the downloaded package `euroconnector-clientapp-*-win10-x64.zip` into a local folder, for instance `C:\APPS\euroconnector-clientapp`;
-- then click on the executable file `EuroConnector.ClientApp.exe` and the application is ready to use.
+- then click on the executable file `EuroConnector.ClientApp.exe` and now you are ready to run your application for the first time.
 
 ### Navigating the application
 After you start the `EuroConnector.ClientApp.exe` the following application view should be loaded:
@@ -26,7 +26,7 @@ After you start the `EuroConnector.ClientApp.exe` the following application view
 The next sections explains the functions which are available in the application.
 
 #### Menu item | Setup
-First what you need to do is to prepare the application for the work. You should have the connection credentials to the API which are created by your ERP or your Access point provider. If you don't have it, please contact your provider.
+First what you need to do is to prepare the connection to the Euroconnector OpenAPI. The API is handled by the Access point provider. The connection credentials are created by the ERP/EDI provider or the Access point provider. If you don't have the credentials, please contact the provider(s).
 
 Once you have the credentials, please enter them into the application **Setup** fields:
  - User name
