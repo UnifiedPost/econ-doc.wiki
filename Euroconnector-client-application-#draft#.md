@@ -48,7 +48,7 @@ Presents the dashboard of the application. It contains several parts:
 #### Menu item | Inbox
 The view like below is displayed should be loaded when you select the Inbox item:
 
-![Euroconnector Inbox](https://einvoice.epay.lt/documentation/.econ-images/econ-inbox1.PNG)
+![Euroconnector Inbox](https://einvoice.epay.lt/documentation/.econ-images/econ-inbox.PNG)
 
 
 #### Menu item | Outbox
