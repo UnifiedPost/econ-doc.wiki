@@ -37,7 +37,7 @@ and click **[SAVE]** button.
 
 The connection should be established and you will be moved to the [**Home**](#menu-item--home) screen of the application.
 
-Also you will be asked to enter the settings for Inbox and Outbox folders. Please enter them and click **[SAVE]** button.
+Also you will be asked to enter the settings for Inbox and Outbox. Please enter them and click **[SAVE]** button.
 
 
 #### Menu item | Home
@@ -49,10 +49,17 @@ Presents the dashboard of the application. It contains several parts:
 ![Euroconnector Home](https://einvoice.epay.lt/documentation/.econ-images/econ-home.PNG)
 
 #### Menu item | Inbox
-The view like below is displayed should be loaded when you select the Inbox item:
+The view like below is displayed when you select the Inbox item:
 
-![Euroconnector Inbox](https://einvoice.epay.lt/documentation/.econ-images/econ-inbox.PNG)
+![Euroconnector Inbox](https://einvoice.epay.lt/documentation/.econ-images/econ-inbox1.PNG)
 
+There are few operations available here:
+ - View Document Data - retrieves more metadata about newly received document. It depends on Access point provider's implementation how many data is displayed.
+ - Download Document - downloads the document content from the API and saves it to the local Inbox folder as BIS3 UBL file. Open that folder in order to read those files.
+
+If you want to download all received documents at once, please click the button **[DOWNLOAD ALL DOCUMENTS]**.
+
+If there is no new documents in Inbox, the document table is not displayed.
 
 #### Menu item | Outbox
 xxxx
