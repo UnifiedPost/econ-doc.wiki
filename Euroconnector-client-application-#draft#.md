@@ -35,7 +35,8 @@ Once you have the credentials, please enter them into the application **Setup** 
 
 and click **[SAVE]** button.
 
-The connection should be established and you will be moved to the **Home** screen of the application.
+The connection should be established and you will be moved to the [**Home**](#home) screen of the application.
+
 
 #### Menu item | Home
 Presents the dashboard of the application. It contains several parts:
