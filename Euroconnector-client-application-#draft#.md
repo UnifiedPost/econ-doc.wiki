@@ -21,7 +21,7 @@ In order to start using it you need to:
 ### Navigating the application
 After you start the `EuroConnector.ClientApp.exe` the following application view should be loaded:
 
-![Euroconnector application view](https://einvoice.epay.lt/documentation/.econ-images/econ-home.PNG)
+![Euroconnector application view](https://adas.org.au/wp-content/uploads/2017/12/IPU-CET-Application-Form-150x150.jpg)
 
 The next sections explains the functions which are available in the application.
 
@@ -43,7 +43,7 @@ Presents the dashboard of the application. It contains several parts:
 - the version and some additional information from the Access point API. Information is presented if the connection to the API was established successfully;
 - the version of the current application.
 
-![Euroconnector application view](https://adas.org.au/wp-content/uploads/2017/12/IPU-CET-Application-Form-150x150.jpg)
+![Euroconnector application view](https://einvoice.epay.lt/documentation/.econ-images/econ-home.PNG)
 
 #### Menu item | Inbox
 xxxx
