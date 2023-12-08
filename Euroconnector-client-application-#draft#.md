@@ -21,7 +21,7 @@ In order to start using it you need to:
 ### Navigating the application
 After you start the `EuroConnector.ClientApp.exe` the following application view should be loaded:
 
-![Euroconnector econ-first-run-setup](https://einvoice.epay.lt/documentation/.econ-images/econ-first-run-setup.PNG)
+<img src="https://einvoice.epay.lt/documentation/.econ-images/econ-first-run-setup.PNG" width=60%>
 
 The next sections explains the functions which are available in the application.
 
@@ -51,7 +51,7 @@ Presents the dashboard of the application. It contains several parts:
 #### Menu item | Inbox
 The view like below is displayed when you select the Inbox item:
 
-![Euroconnector Inbox](https://einvoice.epay.lt/documentation/.econ-images/econ-inbox1.PNG)
+<img src="https://einvoice.epay.lt/documentation/.econ-images/econ-inbox1.PNG" width=75%>
 
 There are few operations available here:
  - View Document Data - retrieves more metadata about newly received document. It depends on Access point provider's implementation how many data is displayed.
@@ -59,10 +59,13 @@ There are few operations available here:
 
 If you want to download all received documents at once, please click the button **[DOWNLOAD&nbsp;ALL&nbsp;DOCUMENTS]**.
 
-If there is no new documents in Inbox, the document table is not displayed.
+The documents table is not displayed if there is no new documents in the Inbox.
 
 #### Menu item | Outbox
-xxxx
+Select on Outbox menu item in order to see your outgoing documents:
+
+<img src="https://einvoice.epay.lt/documentation/.econ-images/econ-outbox1.PNG" width=75%>
+
 
 
 #### Menu item | Logs
