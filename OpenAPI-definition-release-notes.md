@@ -21,7 +21,7 @@
  - end-point **GET /Authorization/token-refresh**
    - responses adjusted: 400, 401, 403
  - Enumerator **DocumentStatusEnum** enriched
-   > [new, sent, `delivered`, received, error, held, deleted]
+   - [new, sent, `delivered`, received, error, held, deleted] ⚠️
  - end-point **GET /Documents/received-list** ⚠️
    - `POST` method changed into `GET`
  - end-point **POST /Documents/search**
