@@ -8,9 +8,9 @@
  - end-point **POST /Documents/send**
    - description improved 
  - end-point **POST /Documents/search**
-  - added new fields: createdBetween, updatedBetween ⚠️
+   - added new fields: createdBetween, updatedBetween ⚠️
  - end-point **POST /Entities/search**
-  - added new fields: createdBetween, updatedBetween ⚠️
+   - added new fields: createdBetween, updatedBetween ⚠️
 
 
 ### Release: 2023-11-06 | v1.0.1
