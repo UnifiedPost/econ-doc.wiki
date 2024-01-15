@@ -11,7 +11,7 @@
    - added new optional fields: `createdBetween`, `updatedBetween`
  - end-point **POST /Entities/search**
    - added new optional fields: `createdBetween`, `updatedBetween`
- - fixed the responses by adding field `entityInfo.phoneNumber` (was missing in the previous release) ⚠️
+ - dar neištaisyta // fixed the responses by adding field `entityInfo.phoneNumber` (was missing in the previous release) ⚠️
     - end-point **POST /Entities/create**
     - end-point **GET /Entities/{id}**
     - end-point **PUT /Entities/{id}/edit**
