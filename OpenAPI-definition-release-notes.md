@@ -8,11 +8,18 @@
  - end-point **POST /Documents/send**
    >  description improved 
  - end-point **POST /Documents/search**
-   - added new fields: `createdBetween`, `updatedBetween` ⚠️
+   - added new optional fields: `createdBetween`, `updatedBetween`
  - end-point **POST /Entities/search**
-   - added new fields: `createdBetween`, `updatedBetween` ⚠️
- - end-point **POST /Entities/create**
-   - fixed field `entityInfo.phoneNumber` in the response (was missing in the previous release) ⚠️
+   - added new optional fields: `createdBetween`, `updatedBetween`
+ - fixed the responses by adding field `entityInfo.phoneNumber` (was missing in the previous release) ⚠️
+    - end-point **POST /Entities/create**
+    - end-point **GET /Entities/{id}**
+    - end-point **PUT /Entities/{id}/edit**
+    - end-point **PUT /Entities/{id}/secret-key**
+    - end-point **POST /Entities/search**
+
+
+
 
 
 ### Release: 2023-11-06 | v1.0.1
