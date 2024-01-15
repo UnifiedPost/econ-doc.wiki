@@ -1,9 +1,6 @@
 ## Release notes
 
 ### Release: 2024-01-16 | v1.1
-
-Improvements after the audit
-
  - end-point **GET /Documents/standards**
    > description improved
  - end-point **GET /Documents/types**
