@@ -4,7 +4,7 @@
  - end-point **GET /Documents/standards**
    > description improved
  - end-point **GET /Documents/types**
-   - added new document types to an Enumerator [Invoice, CreditNote, `MessageLevelResponse`, `InvoiceResponse`] ⚠️
+   - added new document types: `MessageLevelResponse`, `InvoiceResponse` ⚠️
  - end-point **POST /Documents/send**
    >  description improved 
  - end-point **POST /Documents/search**
