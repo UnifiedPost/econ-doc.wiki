@@ -2,7 +2,15 @@
 
 ### Release: 2024-01-16 | v1.1
  - end-point **GET /Documents/standards**
-   - description url change to "[Peppol BIS 3.0 Post-Award](https://peppol.org/documentation/technical-documentation/post-award-documentation/)"
+   - description improved
+ - end-point **GET /Documents/types**
+   - added new document types: MessageLevelResponse, InvoiceResponse ⚠️
+ - end-point **POST /Documents/send**
+   - description improved 
+ - end-point **POST /Documents/search**
+  - added new fields: createdBetween, updatedBetween ⚠️
+ - end-point **POST /Entities/search**
+  - added new fields: createdBetween, updatedBetween ⚠️
 
 
 ### Release: 2023-11-06 | v1.0.1
