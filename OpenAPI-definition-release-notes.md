@@ -2,12 +2,11 @@
 
 ### Release: 2024-01-16 | v1.1
  - end-point **GET /Documents/standards**
-   - description improved
+   > description improved
  - end-point **GET /Documents/types**
-   - added new document types: MessageLevelResponse, InvoiceResponse ⚠️
-   > Enumerator enriched [Invoice, CreditNote, MessageLevelResponse, InvoiceResponse]
+   - added new document types to an Enumerator [Invoice, CreditNote, `MessageLevelResponse`, `InvoiceResponse`] ⚠️
  - end-point **POST /Documents/send**
-   - description improved 
+   >  description improved 
  - end-point **POST /Documents/search**
    - added new fields: createdBetween, updatedBetween ⚠️
  - end-point **POST /Entities/search**
