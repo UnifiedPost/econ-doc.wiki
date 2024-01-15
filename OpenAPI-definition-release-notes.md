@@ -1,5 +1,10 @@
 ## Release notes
 
+### Release: 2024-01-16 | v1.1
+ - end-point **GET /Documents/standards**
+   - description url change to "[Peppol BIS 3.0 Post-Award](https://peppol.org/documentation/technical-documentation/post-award-documentation/)"
+
+
 ### Release: 2023-11-06 | v1.0.1
  - end-point **POST /Authorization/token-create**
    - responses adjusted: 400, 401
