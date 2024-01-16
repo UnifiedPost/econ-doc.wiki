@@ -9,7 +9,7 @@
     - /Entities/{id}/edit
     - /Entities/{id}/secret-key
     - /Entities/search
- - improved the requests of the `*/search` methods by adding two optional fields: `createdBetween`, `updatedBetween`. Reflects to 
+ - improved the requests of the `*/search` methods by adding two optional fields: `createdBetween`, `updatedBetween` (schema `dto_DateIsBetween`). Reflects to 
     - /Documents/search
     - /Entities/search
  - improved the responses of the `/Documents/*` methods by adding new optional field `peppolMessageId`. Reflects to 
