@@ -3,6 +3,13 @@
 ### Release: v1.1
 > comming soon
  - 🆕 Added new document types `MessageLevelResponse` and `InvoiceResponse` to the response of the method `/Documents/types`
+ - description improved in the following methods 
+   - /Documents/standards
+   - /Documents/types
+   - /Documents/send
+   - /Documents/search
+   - /Entities/create
+   - /Entities/search
  - ⚠️ Fixed the `/Entities` responses by adding field `entityInfo.phoneNumber` (it was missing in the previous release). The change reflects to the following methods:
     - /Entities/create
     - /Entities/{id}
@@ -15,13 +22,6 @@
  - improved the responses of the `/Documents/*` methods by adding new optional field `peppolMessageId`. Reflects to 
     - /Documents/{id}
     - /Documents/search
- - description improved in the following methods 
-   - /Documents/standards
-   - /Documents/types
-   - /Documents/send
-   - /Documents/search
-   - /Entities/create
-   - /Entities/search
 
 ### Release: v1.0.1
 > 2023-11-06
