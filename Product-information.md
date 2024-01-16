@@ -1,4 +1,4 @@
-# Euroconnector OpenAPI definition
+# Product information
 
  - [Euroconnector OpenAPI definition](https://app.swaggerhub.com/apis-docs/euroconnector/econ-def)
  - [Product information (EN)](https://www.unifiedpostgroup.com/products/econnector)
