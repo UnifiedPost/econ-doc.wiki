@@ -2,7 +2,12 @@
 
 ### Release: v1.1
 > comming soon
- - 🆕 Added new document types `MessageLevelResponse` and `InvoiceResponse` to the response of the method `/Documents/types`
+ - 🆕 The solution enriched with two document types: `MessageLevelResponse` and `InvoiceResponse`. The change reflects to the methods:
+   - /Documents/types
+   - /Documents/send
+   - /Documents/{id}
+   - /Documents/search   
+   - /Entities/create (AP side  only)
  - description improved in the following methods 
    - /Documents/standards
    - /Documents/types
