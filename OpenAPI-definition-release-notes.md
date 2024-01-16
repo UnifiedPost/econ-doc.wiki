@@ -3,15 +3,18 @@
 ### Release: v1.1
 > 2024-01-16
  - ⚠️ Added new document types `MessageLevelResponse` and `InvoiceResponse` to the response of the method `/Documents/types`
- - ⚠️ Fixed the `/Entities` responses by adding field `entityInfo.phoneNumber` (was missing in the previous release). It reflects to the following methods:
+ - ⚠️ Fixed the `/Entities` responses by adding field `entityInfo.phoneNumber` (it was missing in the previous release). The change reflects to the following methods:
     - /Entities/create
     - /Entities/{id}
     - /Entities/{id}/edit
     - /Entities/{id}/secret-key
     - /Entities/search
- - improved requests of `*/search` methods by adding new optional fields: `createdBetween`, `updatedBetween`. Reflects to 
+ - improved the requests of the `*/search` methods by adding two optional fields: `createdBetween`, `updatedBetween`. Reflects to 
     - /Documents/search
     - /Entities/search
+ - improved the responses of the `/Documents/*` methods by adding new optional field `peppolMessageId`. Reflects to 
+    - /Documents/{id}
+    - /Documents/search
  - description improved of the following methods 
    - /Documents/standards
    - /Documents/types
