@@ -2,15 +2,14 @@
 
 ### Release: v1.1
 > 2024-01-16
- - ⚠️ Added new document types: `MessageLevelResponse`, `InvoiceResponse` 
-    - the method /Documents/types
- - ⚠️ Fixed the responses by adding field `entityInfo.phoneNumber` (was missing in the previous release). It reflects to the following methods:
+ - ⚠️ Added new document types `MessageLevelResponse` and `InvoiceResponse` to the response of the method `/Documents/types`
+ - ⚠️ Fixed the `/Entities` responses by adding field `entityInfo.phoneNumber` (was missing in the previous release). It reflects to the following methods:
     - /Entities/create
     - /Entities/{id}
     - /Entities/{id}/edit
     - /Entities/{id}/secret-key
     - /Entities/search
- - improved requests of **search** methods by adding new optional fields: `createdBetween`, `updatedBetween`. Reflects to 
+ - improved requests of `*/search` methods by adding new optional fields: `createdBetween`, `updatedBetween`. Reflects to 
     - /Documents/search
     - /Entities/search
  - description improved of the following methods 
