@@ -1,28 +1,28 @@
 ## Release notes
 
-### Release: 2024-01-16 | v1.1
+### Release: v1.1
+> 2024-01-16
  - end-point **GET /Documents/standards**
-   > description improved
+   - description improved
  - end-point **GET /Documents/types**
    - added new document types: `MessageLevelResponse`, `InvoiceResponse` ⚠️
  - end-point **POST /Documents/send**
-   >  description improved 
+   -  description improved 
  - end-point **POST /Documents/search**
    - added new optional fields: `createdBetween`, `updatedBetween`
  - end-point **POST /Entities/search**
    - added new optional fields: `createdBetween`, `updatedBetween`
- - dar neištaisyta // fixed the responses by adding field `entityInfo.phoneNumber` (was missing in the previous release) ⚠️
+ - fixed the responses by adding field `entityInfo.phoneNumber` (was missing in the previous release) ⚠️
+> dar neištaisyta
+
     - end-point **POST /Entities/create**
     - end-point **GET /Entities/{id}**
     - end-point **PUT /Entities/{id}/edit**
     - end-point **PUT /Entities/{id}/secret-key**
     - end-point **POST /Entities/search**
 
-
-
-
-
-### Release: 2023-11-06 | v1.0.1
+### Release: v1.0.1
+> 2023-11-06
  - end-point **POST /Authorization/token-create**
    - responses adjusted: 400, 401
  - end-point **GET /Authorization/token-refresh**
@@ -45,7 +45,6 @@
  - end-point **PUT /Entities/{id}/secret-key**
    - response adjusted: 200
 
-
-
-### Release: 2023-10-13 | v1.0.0
+### Release: v1.0
+> 2023-10-13
  - initial version
