@@ -15,11 +15,13 @@
  - improved the responses of the `/Documents/*` methods by adding new optional field `peppolMessageId`. Reflects to 
     - /Documents/{id}
     - /Documents/search
- - description improved of the following methods 
+ - description improved in the following methods 
    - /Documents/standards
    - /Documents/types
    - /Documents/send
+   - /Documents/search
    - /Entities/create
+   - /Entities/search
 
 ### Release: v1.0.1
 > 2023-11-06
