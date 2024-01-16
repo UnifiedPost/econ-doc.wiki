@@ -2,7 +2,7 @@
 
 ### Release: v1.1
 > 2024-01-16
- - ⚠️ Added new document types `MessageLevelResponse` and `InvoiceResponse` to the response of the method `/Documents/types`
+ - 🆕 Added new document types `MessageLevelResponse` and `InvoiceResponse` to the response of the method `/Documents/types`
  - ⚠️ Fixed the `/Entities` responses by adding field `entityInfo.phoneNumber` (it was missing in the previous release). The change reflects to the following methods:
     - /Entities/create
     - /Entities/{id}
