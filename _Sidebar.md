@@ -1,5 +1,5 @@
 # Euroconnector
-* [OpenAPI definition][econdef]
+* [Product information][econdef]
 * [OpenAPI definition release notes][econrel]
 
 [econdef]: /UnifiedPost/econ-doc/wiki/OpenAPI-definition
