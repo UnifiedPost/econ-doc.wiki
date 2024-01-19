@@ -24,7 +24,7 @@
  - improved the requests of the `*/search` methods by adding two optional fields: `createdBetween`, `updatedBetween` (schema `dto_DateIsBetween`). Reflects to 
     - /Documents/search
     - /Entities/search
- - improved the responses of the `/Documents/*` methods by adding new optional field `peppolMessageId`. Reflects to 
+ - improved a few `/Documents/*` methods by adding two optional fields `peppolMessageId` and `documentReference`. Reflects to 
     - /Documents/{id}
     - /Documents/search
 
