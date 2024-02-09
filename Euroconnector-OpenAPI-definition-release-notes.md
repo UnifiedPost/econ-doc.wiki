@@ -1,7 +1,7 @@
 ## Release notes
 
 ### Release: v1.1
-> comming soon
+> 2024-02-09
  - 🆕 The solution enriched with two document types: `MessageLevelResponse` and `InvoiceResponse`. The change reflects to the methods:
    - /Documents/types
    - /Documents/send
@@ -15,7 +15,7 @@
    - /Documents/search
    - /Entities/create
    - /Entities/search
- - ⚠️ Fixed the `/Entities` responses by adding field `entityInfo.phoneNumber` (it was missing in the previous release). The change reflects to the following methods:
+ - ⚠️ Fixed the `/Entities` messages by adding field `entityInfo.phoneNumber` (it was missing in the previous release). The change reflects to the following methods:
     - /Entities/create
     - /Entities/{id}
     - /Entities/{id}/edit
