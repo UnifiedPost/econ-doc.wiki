@@ -1,1 +1,3 @@
-Welcome to the econ-doc wiki!
+## Euroconnector OpenAPI
+
+Welcome to the Euroconnector OpenAPI wiki!
